@@ -12,12 +12,16 @@
 
   let select: HTMLSelectElement | undefined = $state();
 
-  // the options can be folded away to free the view (remembered per browser)
+  // the options can be folded away to free the view (remembered per browser);
+  // on a narrow bracket (a phone) they start folded so they don't cover the battles
   const KEY = "battles-manager:tools-open";
+  const NARROW = 640;
   let open = $state(true);
   onMount(() => {
     try {
-      open = localStorage.getItem(KEY) !== "0";
+      const saved = localStorage.getItem(KEY);
+      const width = el?.closest(".svelte-flow")?.clientWidth ?? innerWidth;
+      open = saved === null ? width >= NARROW : saved !== "0";
     } catch {}
   });
   function toggle() {
