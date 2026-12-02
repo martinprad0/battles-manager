@@ -1,0 +1,19 @@
+# systemd user unit on the server: ~/.config/systemd/user/battles-manager.service
+#   systemctl --user daemon-reload && systemctl --user enable --now battles-manager
+[Unit]
+Description=Battles of Giants bracket manager
+After=network-online.target
+
+[Service]
+WorkingDirectory=%h/battles-manager
+ExecStart=/usr/bin/node build
+# Only cloudflared (on this machine) reaches it; Access is checked in the app too.
+Environment=HOST=127.0.0.1 PORT=8098 NODE_ENV=production
+Environment=ORIGIN=https://brackets.example.com
+# GOOGLE_APPLICATION_CREDENTIALS, ACCESS_AUD, optional ACCESS_EMAILS
+EnvironmentFile=%h/battles-manager/secrets/manager.env
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=default.target

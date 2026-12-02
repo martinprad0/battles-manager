@@ -1,0 +1,201 @@
+{
+ "v": 2,
+ "name": "Top 16 Locking · Demo Jam 2026",
+ "depth": 4,
+ "status": "draft",
+ "color": "#00e7ff",
+ "current": null,
+ "players": [
+  {
+   "id": 1,
+   "name": "Nova",
+   "info": {
+    "score": 9,
+    "country": "Colombia"
+   }
+  },
+  {
+   "id": 2,
+   "name": "Kid Echo",
+   "info": {
+    "score": 7,
+    "country": "México"
+   }
+  },
+  {
+   "id": 3,
+   "name": "Lumen",
+   "info": {
+    "score": 8,
+    "country": "Chile"
+   }
+  },
+  {
+   "id": 4,
+   "name": "Bounce",
+   "info": {
+    "score": 6,
+    "country": "Perú"
+   }
+  },
+  {
+   "id": 5,
+   "name": "Mia Flux",
+   "info": {
+    "score": 9,
+    "country": "Colombia"
+   }
+  },
+  {
+   "id": 6,
+   "name": "Tetris",
+   "info": {
+    "score": 5,
+    "country": "Argentina"
+   }
+  },
+  {
+   "id": 7,
+   "name": "Rafa Pop",
+   "info": {
+    "score": 7,
+    "country": "Venezuela"
+   }
+  },
+  {
+   "id": 8,
+   "name": "Juno",
+   "info": {
+    "score": 6,
+    "country": "Ecuador"
+   }
+  },
+  {
+   "id": 9,
+   "name": "Stix",
+   "info": {
+    "score": 4,
+    "country": "Brasil"
+   }
+  },
+  {
+   "id": 10,
+   "name": "Ola",
+   "info": {
+    "score": 3,
+    "country": "Colombia"
+   }
+  },
+  {
+   "id": 11,
+   "name": "Dime",
+   "info": {
+    "score": 4,
+    "country": "Panamá"
+   }
+  },
+  {
+   "id": 12,
+   "name": "Kiro",
+   "info": {
+    "score": 2,
+    "country": "Colombia"
+   }
+  }
+ ],
+ "matches": [
+  {
+   "id": "0",
+   "items": [],
+   "winner": 0,
+   "next": null
+  },
+  {
+   "id": "1",
+   "items": [],
+   "winner": 0,
+   "next": "0"
+  },
+  {
+   "id": "2",
+   "items": [],
+   "winner": 0,
+   "next": "0"
+  },
+  {
+   "id": "3",
+   "items": [],
+   "winner": 0,
+   "next": "1"
+  },
+  {
+   "id": "4",
+   "items": [],
+   "winner": 0,
+   "next": "1"
+  },
+  {
+   "id": "5",
+   "items": [],
+   "winner": 0,
+   "next": "2"
+  },
+  {
+   "id": "6",
+   "items": [],
+   "winner": 0,
+   "next": "2"
+  },
+  {
+   "id": "7",
+   "items": [],
+   "winner": 0,
+   "next": "3"
+  },
+  {
+   "id": "8",
+   "items": [],
+   "winner": 0,
+   "next": "3"
+  },
+  {
+   "id": "9",
+   "items": [],
+   "winner": 0,
+   "next": "4"
+  },
+  {
+   "id": "10",
+   "items": [],
+   "winner": 0,
+   "next": "4"
+  },
+  {
+   "id": "11",
+   "items": [],
+   "winner": 0,
+   "next": "5"
+  },
+  {
+   "id": "12",
+   "items": [],
+   "winner": 0,
+   "next": "5"
+  },
+  {
+   "id": "13",
+   "items": [],
+   "winner": 0,
+   "next": "6"
+  },
+  {
+   "id": "14",
+   "items": [],
+   "winner": 0,
+   "next": "6"
+  }
+ ],
+ "updatedAt": 1796232224683,
+ "rev": 1,
+ "updatedBy": "dev@localhost"
+}

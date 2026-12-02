@@ -1,0 +1,16 @@
+# systemd user unit on the event laptop :
+#   install -Dm644 show/calicapitalfest-show.service ~/.config/systemd/user/calicapitalfest-show.service
+#   systemctl --user daemon-reload && systemctl --user start calicapitalfest-show
+#   journalctl --user -u calicapitalfest-show -f
+[Unit]
+Description=Cali Capital show server (editor :8100, screen :8101, show channel)
+After=network-online.target
+
+[Service]
+WorkingDirectory=%h/Documents/Programming/Svelte/testing
+ExecStart=/usr/bin/node show/server.js
+Restart=always
+RestartSec=1
+
+[Install]
+WantedBy=default.target

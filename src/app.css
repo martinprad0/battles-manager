@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+@source "../node_modules/flowbite-svelte-icons/dist";
+
+/* Dashboard palette. --accent is the open tournament's colour (App.svelte). */
+:root {
+	--bg: #0a0c10;
+	--surface: #0f131a;
+	--surface-2: #151a23;
+	--surface-3: #1c2330;
+	--border: #222a37;
+	--border-strong: #2e394a;
+	--text: #e7eaf0;
+	--muted: #8b95a7;
+	--faint: #5b6577;
+	--accent: #7c6cff;
+	--ok: #3ddc97;
+	--warn: #f5b83d;
+	--danger: #ff5c6c;
+	--live: #acff00;
+	--radius: 10px;
+	color-scheme: dark;
+
+	/* Flowbite/Tailwind "primary" kept for anything still using it */
+	--color-primary-400: #8b7dff;
+	--color-primary-500: #7c6cff;
+	--color-primary-600: #6a59f5;
+	--color-primary-700: #5a49e0;
+	--color-primary-800: #2a2f45;
+	--color-primary-900: #1c2030;
+}
+
+html,
+body {
+	height: 100%;
+	margin: 0;
+	background: var(--bg);
+	color: var(--text);
+	font: 14px/1.45 Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* shared controls */
+.btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	height: 32px;
+	padding: 0 12px;
+	border-radius: 8px;
+	border: 1px solid var(--border-strong);
+	background: var(--surface-2);
+	color: var(--text);
+	font-weight: 600;
+	font-size: 13px;
+	white-space: nowrap;
+	cursor: pointer;
+	transition: background 0.12s, border-color 0.12s;
+}
+.btn:hover {
+	background: var(--surface-3);
+	border-color: #3d4a5f;
+}
+.btn:disabled {
+	opacity: 0.45;
+	cursor: default;
+}
+.btn--primary {
+	background: var(--accent);
+	border-color: transparent;
+	color: #0a0c10;
+}
+.btn--primary:hover {
+	background: var(--accent);
+	filter: brightness(1.1);
+}
+.btn--danger {
+	color: var(--danger);
+}
+.btn--icon {
+	width: 32px;
+	padding: 0;
+	justify-content: center;
+}
+.field {
+	height: 32px;
+	padding: 0 10px;
+	border-radius: 8px;
+	border: 1px solid var(--border-strong);
+	background: var(--bg);
+	color: var(--text);
+	font-size: 13px;
+	outline: none;
+}
+.field:focus {
+	border-color: var(--accent);
+	box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 25%, transparent);
+}
+.label {
+	font-size: 11px;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--faint);
+}
+.pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	height: 22px;
+	padding: 0 8px;
+	border-radius: 999px;
+	font-size: 11px;
+	font-weight: 700;
+	background: var(--surface-3);
+	color: var(--muted);
+	white-space: nowrap;
+}
+.pill--live {
+	background: color-mix(in srgb, var(--live) 16%, transparent);
+	color: var(--live);
+}
+.pill--done {
+	background: color-mix(in srgb, var(--ok) 14%, transparent);
+	color: var(--ok);
+}
+.pill--legacy {
+	background: color-mix(in srgb, var(--warn) 14%, transparent);
+	color: var(--warn);
+}
+.dot {
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	flex: none;
+}

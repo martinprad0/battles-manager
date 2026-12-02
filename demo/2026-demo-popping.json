@@ -1,0 +1,212 @@
+{
+ "v": 2,
+ "name": "Top 8 Popping · Demo Jam 2026",
+ "depth": 3,
+ "status": "live",
+ "color": "#ff46d4",
+ "current": "2",
+ "players": [
+  {
+   "id": 1,
+   "name": "Nova",
+   "info": {
+    "score": 9,
+    "country": "Colombia"
+   }
+  },
+  {
+   "id": 2,
+   "name": "Kid Echo",
+   "info": {
+    "score": 7,
+    "country": "México"
+   }
+  },
+  {
+   "id": 3,
+   "name": "Lumen",
+   "info": {
+    "score": 8,
+    "country": "Chile"
+   }
+  },
+  {
+   "id": 4,
+   "name": "Bounce",
+   "info": {
+    "score": 6,
+    "country": "Perú"
+   }
+  },
+  {
+   "id": 5,
+   "name": "Mia Flux",
+   "info": {
+    "score": 9,
+    "country": "Colombia"
+   }
+  },
+  {
+   "id": 6,
+   "name": "Tetris",
+   "info": {
+    "score": 5,
+    "country": "Argentina"
+   }
+  },
+  {
+   "id": 7,
+   "name": "Rafa Pop",
+   "info": {
+    "score": 7,
+    "country": "Venezuela"
+   }
+  },
+  {
+   "id": 8,
+   "name": "Juno",
+   "info": {
+    "score": 6,
+    "country": "Ecuador"
+   }
+  },
+  {
+   "id": 9,
+   "name": "Stix",
+   "info": {
+    "score": 4,
+    "country": "Brasil"
+   }
+  },
+  {
+   "id": 10,
+   "name": "Ola",
+   "info": {
+    "score": 3,
+    "country": "Colombia"
+   }
+  },
+  {
+   "id": 11,
+   "name": "Dime",
+   "info": {
+    "score": 4,
+    "country": "Panamá"
+   }
+  },
+  {
+   "id": 12,
+   "name": "Kiro",
+   "info": {
+    "score": 2,
+    "country": "Colombia"
+   }
+  }
+ ],
+ "matches": [
+  {
+   "id": "0",
+   "items": [
+    {
+     "id": "0-1",
+     "player_id": 1
+    }
+   ],
+   "winner": 0,
+   "next": null
+  },
+  {
+   "id": "1",
+   "items": [
+    {
+     "id": "1-1",
+     "player_id": 1
+    },
+    {
+     "id": "1-5",
+     "player_id": 5
+    }
+   ],
+   "winner": 1,
+   "next": "0"
+  },
+  {
+   "id": "2",
+   "items": [
+    {
+     "id": "2-2",
+     "player_id": 2
+    },
+    {
+     "id": "2-3",
+     "player_id": 3
+    }
+   ],
+   "winner": 0,
+   "next": "0"
+  },
+  {
+   "id": "3",
+   "items": [
+    {
+     "id": "3-1",
+     "player_id": 1
+    },
+    {
+     "id": "3-8",
+     "player_id": 8
+    }
+   ],
+   "winner": 1,
+   "next": "1"
+  },
+  {
+   "id": "4",
+   "items": [
+    {
+     "id": "4-4",
+     "player_id": 4
+    },
+    {
+     "id": "4-5",
+     "player_id": 5
+    }
+   ],
+   "winner": 5,
+   "next": "1"
+  },
+  {
+   "id": "5",
+   "items": [
+    {
+     "id": "5-2",
+     "player_id": 2
+    },
+    {
+     "id": "5-7",
+     "player_id": 7
+    }
+   ],
+   "winner": 2,
+   "next": "2"
+  },
+  {
+   "id": "6",
+   "items": [
+    {
+     "id": "6-3",
+     "player_id": 3
+    },
+    {
+     "id": "6-6",
+     "player_id": 6
+    }
+   ],
+   "winner": 3,
+   "next": "2"
+  }
+ ],
+ "updatedAt": 1796232224683,
+ "rev": 1,
+ "updatedBy": "dev@localhost"
+}
