@@ -24,7 +24,7 @@ to add or change scenes, is in `calicapitalfest/show/SCENES.md`.
   teams, so the editor has its buttons before OBS is open.
 - **Tournaments** (`…/games/*.json`): the editor saves locally, so the screen
   has the change at once. They sync with Firestore by `updatedAt`, newest wins:
-  - phone edits on torneos.figarofigaro.org arrive within about a second;
+  - phone edits on the online manager arrive within about a second;
   - local edits upload in the background;
   - while offline they queue and upload when the connection is back, unless
     Firestore has something newer by then.
