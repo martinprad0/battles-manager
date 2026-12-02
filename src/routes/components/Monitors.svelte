@@ -16,7 +16,7 @@
      by postMessage; it does the editing itself (StoryEdit in calicapitalfest)
      and sends the whole scene back here to be saved. -->
 <script lang="ts">
-    import { onMount } from "svelte";
+    import { onMount, untrack } from "svelte";
     import { isMedia, library, saveScene, set, show, uploadMedia, type Scene } from "$lib/show";
 
     let { selected }: { selected: string } = $props();
@@ -35,7 +35,7 @@
 
     const base = `http://${location.hostname}:8101/live?show`;
     // first scene only for the iframe's first load; afterwards it's re-pinned
-    const firstPv = pv;
+    const firstPv = untrack(() => pv);
     let pvFrame: HTMLIFrameElement | undefined = $state();
     let pvReady = $state(false);
     const cmd = (m: Record<string, unknown>) => {
